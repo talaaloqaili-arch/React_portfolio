@@ -10,10 +10,10 @@ A modern, responsive personal portfolio website migrated and rebuilt from static
 - **Responsive Design:** Preserved and enhanced cross-device responsiveness across mobile, tablet, and desktop screens.
 
 ## 🛠️ Built With
-- **React.js**
-- **JavaScript (ES6+)**
-- **CSS3 / Flexbox & Grid** *(or Tailwind CSS / CSS Modules - عدّلها حسب ما استخدمت)*
-- **Vite / Create React App** *(عدّلها حسب أداة البناء)*
+- React.js
+- JavaScript (ES6+)
+- CSS3 / Flexbox & Grid (Tailwind CSS)
+- Vite 
 
 ## 📂 Project Structure
 ```text
