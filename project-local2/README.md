@@ -42,6 +42,7 @@ The site is organized into five main sections:
 
 - **HTML5** – semantic page structure
 - **CSS3** – Flexbox, custom properties, `@keyframes` animations, media queries
+- React.js
 - **[Font Awesome](https://fontawesome.com/)** – icon library (loaded via CDN)
 
 ---
