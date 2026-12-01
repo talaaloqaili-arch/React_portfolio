@@ -1,6 +1,6 @@
 # Tala Oqaili — Personal Portfolio Website
 
-A fully responsive personal portfolio website built with **pure HTML and CSS**, created as part of the Personal Portfolio Website Project (C7 – Amman, Class B). The site works as a live digital resume that introduces me, highlights my background in Cyber Security, showcases my projects, and gives visitors an easy way to get in touch or download my CV.
+A fully responsive personal portfolio website built with **pure HTML / CSS and React.js**, created as part of the Personal Portfolio Website Project (C7 – Amman, Class B). The site works as a live digital resume that introduces me, highlights my background in Cyber Security, showcases my projects, and gives visitors an easy way to get in touch or download my CV.
 
 🔗 **Live Demo:** _add your hosted link here (GitHub Pages, Netlify, etc.)_
 
